@@ -9,8 +9,8 @@
     font-display: swap;
 }
 
-html, body {
-  font-family: VCR_OSD_Mono_Nova !important;
+* {
+  font-family: VCR_OSD_Mono_Nova, Inter !important;
 }
 
 .main-text {
