@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: 'VCR_OSD_Mono_Nova';
+    src: url('./fonts/VCROSDMonoNova.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+.main-text {
+  color: #000;
+  font-family: Inter;
+  font-size: 24px;
+  font-style: normal;
+  line-height: normal;
+}
+
+.main-text_16 {
+  color: #000;
+  font-family: Inter;
+  font-size: 70%;
+  font-style: normal;
+  line-height: normal;
+}
+
+.text-14 {
+  color: #000;
+  font-family: "VCR OSD Mono Nova";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.text-96 {
+  color: #000;
+  font-family: "VCR OSD Mono Nova";
+  font-size: clamp(2.8125rem, 1.5rem + 6vw, 6rem);
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.main-nav {
+  position: absolute;
+  top: 30px;
+  
+  left: 50%;
+  transform: translateX(-50%);
+
+  z-index: 60;
+}
+
+.line {
+  width: 100%;
+  position: absolute;
+  bottom: -20px;
+  opacity: 0;
+  animation: switch 1s infinite;
+}
+
+.line-1 {
+  animation-delay: 0s;
+}
+
+.line-2 {
+  animation-delay: .5s;
+}
+
+@keyframes switch {
+  0% { opacity: 1; }
+  49% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+.catelog-card:hover {
+  scale: 1.1;
+}
+
+.catelog-card_img {
+  width: 200px;
+  height: 200px;
+  user-select: none;
+  pointer-events: none;
+  filter: drop-shadow(0 4px 4px #000);
+}
+
+
+.catalog-loader-card{
+  animation: catalog-card 1s ease infinite;
+}
+
+@keyframes catalog-card {
+  0% {background-color: #d1d5dc;}
+  50% {background-color: #dde0e4;}
+  100% {background-color: #d1d5dc;}
+}
+
+.male-poke {
+  filter: drop-shadow(0 4px 4px #0004FF);
+}
+
+.female-poke {
+  filter: drop-shadow(0 4px 4px #FF00E5);
+}
+
+
+
+.finder-result-bg{
+  position: absolute;
+  bottom: -35px;
+  width: 100%;
+  background: rgba(217, 217, 217, 0.20);
+}
