@@ -9,8 +9,12 @@
     font-display: swap;
 }
 
-* {
+/* * {
   font-family: VCR_OSD_Mono_Nova, Inter !important;
+} */
+
+.main-font{
+  font-family: "VCR_OSD_Mono_Nova";
 }
 
 .main-text {
@@ -31,7 +35,7 @@
 
 .text-14 {
   color: #000;
-  font-family: "VCR OSD Mono Nova";
+  font-family: "VCR_OSD_Mono_Nova";
   font-size: 14px;
   font-style: normal;
   font-weight: 400;
@@ -40,7 +44,7 @@
 
 .text-96 {
   color: #000;
-  font-family: "VCR OSD Mono Nova";
+  font-family: "VCR_OSD_Mono_Nova";
   font-size: clamp(2.8125rem, 1.5rem + 6vw, 6rem);
   font-style: normal;
   font-weight: 400;

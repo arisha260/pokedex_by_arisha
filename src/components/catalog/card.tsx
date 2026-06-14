@@ -14,7 +14,7 @@ export function CatalogCard ({number, src, name}: CardProps) {
     const [error, setError] = useState(false);
 
     return (
-        <Link to={`/catalog/${number}`} className="catelog-card w-50 h-auto flex flex-col transition font-[VCR_OSD_Mono_Nova]">
+        <Link to={`/catalog/${number}`} className="catelog-card w-50 h-auto flex flex-col main-font transition">
 
             { !error ? 
                 <img src={src} alt={`anime - ${name}`} onError={() => setError(true)} className="catelog-card_img"/>
