@@ -6,6 +6,7 @@ import { MainNav } from './components/main_nav.tsx';
 import Catalog from './Catalog.tsx';
 import { PokemonPage } from './components/catalog/pokemon-page.tsx';
 import { Favorites } from './Favorites.tsx';
+import { SendMail } from './SendMail.tsx';
 
 createRoot(document.getElementById('root')!).render(
   <BrowserRouter>
@@ -20,6 +21,8 @@ createRoot(document.getElementById('root')!).render(
         </Route>
 
         <Route path="favorites" element={ <Favorites /> }/>
+
+        <Route path="send-mail" element={ <SendMail /> }/>
       </Routes>
     </main>
   </BrowserRouter>,

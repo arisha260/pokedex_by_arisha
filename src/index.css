@@ -42,6 +42,24 @@
   line-height: normal;
 }
 
+.text-16 {
+  color: #000;
+  font-family: "VCR_OSD_Mono_Nova";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.text-32 {
+  color: #000;
+  font-family: "VCR_OSD_Mono_Nova";
+  font-size: clamp(1.5rem, 1rem + 2.2857vw, 2rem);
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
 .text-96 {
   color: #000;
   font-family: "VCR_OSD_Mono_Nova";
